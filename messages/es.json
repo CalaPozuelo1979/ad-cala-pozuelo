@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "inicio": "Inicio",
+    "plantilla": "Equipos",
+    "resultados": "Resultados",
+    "galeria": "Galería",
+    "patrocinadores": "Patrocinadores",
+    "contacto": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "footer": {
+    "clubDescription": "Club fundado en 1979. Polideportivo El Pradillo, Camino de las Huertas s/n, Pozuelo de Alarcón.",
+    "followUs": "Síguenos",
+    "rights": "Todos los derechos reservados."
+  },
+  "home": {
+    "title": "A.D. Cala Pozuelo",
+    "subtitle": "Club de fútbol de Pozuelo de Alarcón fundado en 1979.",
+    "latestNews": "Últimas noticias",
+    "nextMatch": "Próximo partido",
+    "viewAll": "Ver todas",
+    "viewAllMatches": "Ver calendario",
+    "noUpcoming": "No hay ningún partido programado por el momento.",
+    "noNews": "Todavía no hay noticias publicadas.",
+    "sponsors": "Nuestros patrocinadores",
+    "milestones": {
+      "yearsSuffix": "",
+      "yearsLabel": "Años de historia",
+      "categoryValue": "3ª RFFE",
+      "categoryLabel": "Categoría actual",
+      "playersLabel": "Jugadores en plantilla"
+    },
+    "firstTeam": "Nuestro primer equipo",
+    "firstTeamDescription": "El primer equipo de la A.D. Cala Pozuelo compite esta temporada en 3ª RFFE, la máxima categoría alcanzada por el club en los últimos años.",
+    "viewFullSquad": "Ver plantilla completa",
+    "noPlayers": "La plantilla del primer equipo se publicará próximamente."
+  },
+  "languageSwitcher": {
+    "label": "Idioma"
+  },
+  "news": {
+    "pageTitle": "Noticias",
+    "pageSubtitle": "Toda la actualidad de la A.D. Cala Pozuelo.",
+    "empty": "Todavía no hay noticias publicadas. Vuelve pronto.",
+    "related": "Noticias relacionadas",
+    "back": "Volver a noticias"
+  },
+  "players": {
+    "pageTitle": "Plantilla",
+    "pageSubtitle": "Jugadores de la primera plantilla, temporada actual.",
+    "empty": "La plantilla todavía no está publicada.",
+    "numberShort": "Dorsal"
+  },
+  "matches": {
+    "pageTitle": "Calendario",
+    "pageSubtitle": "Próximos partidos de la temporada.",
+    "empty": "No hay partidos programados por el momento.",
+    "vs": "vs.",
+    "home": "Local",
+    "away": "Visitante",
+    "postponed": "Aplazado"
+  },
+  "results": {
+    "pageTitle": "Resultados",
+    "pageSubtitle": "Partidos jugados y clasificación de liga.",
+    "emptyMatches": "Todavía no se ha jugado ningún partido.",
+    "standingsTitle": "Clasificación",
+    "emptyStandings": "La clasificación no está disponible todavía.",
+    "columns": {
+      "team": "Equipo",
+      "played": "PJ",
+      "won": "PG",
+      "drawn": "PE",
+      "lost": "PP",
+      "goalsFor": "GF",
+      "goalsAgainst": "GC",
+      "points": "Pts"
+    }
+  },
+  "gallery": {
+    "pageTitle": "Galería",
+    "pageSubtitle": "Álbumes de fotos por partido y evento.",
+    "empty": "Todavía no hay álbumes publicados.",
+    "back": "Volver a la galería",
+    "emptyAlbum": "Este álbum no tiene fotos todavía."
+  },
+  "sponsors": {
+    "pageTitle": "Patrocinadores",
+    "pageSubtitle": "Gracias a quienes hacen posible el club.",
+    "empty": "Todavía no hay patrocinadores publicados.",
+    "tiers": {
+      "oro": "Oro",
+      "plata": "Plata",
+      "bronce": "Bronce"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contacto",
+    "pageSubtitle": "Escríbenos o síguenos en redes sociales.",
+    "address": "Dirección",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "social": "Redes sociales",
+    "defaultAddress": "Polideportivo El Pradillo, Camino de las Huertas s/n, Pozuelo de Alarcón"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "plantilla": "Teams",
+    "resultados": "Results",
+    "galeria": "Gallery",
+    "patrocinadores": "Sponsors",
+    "contacto": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "clubDescription": "Club founded in 1979. Polideportivo El Pradillo, Camino de las Huertas s/n, Pozuelo de Alarcón (Madrid, Spain).",
+    "followUs": "Follow us",
+    "rights": "All rights reserved."
+  },
+  "home": {
+    "title": "A.D. Cala Pozuelo",
+    "subtitle": "Football club from Pozuelo de Alarcón, founded in 1979.",
+    "latestNews": "Latest news",
+    "nextMatch": "Next match",
+    "viewAll": "View all",
+    "viewAllMatches": "View fixtures",
+    "noUpcoming": "No matches scheduled at the moment.",
+    "noNews": "No news published yet.",
+    "sponsors": "Our sponsors",
+    "milestones": {
+      "yearsSuffix": "",
+      "yearsLabel": "Years of history",
+      "categoryValue": "3ª RFFE",
+      "categoryLabel": "Current division",
+      "playersLabel": "Players in the squad"
+    },
+    "firstTeam": "Our first team",
+    "firstTeamDescription": "A.D. Cala Pozuelo's first team competes this season in the 3ª RFFE, the highest division the club has reached in recent years.",
+    "viewFullSquad": "View full squad",
+    "noPlayers": "The first team squad will be published soon."
+  },
+  "languageSwitcher": {
+    "label": "Language"
+  },
+  "news": {
+    "pageTitle": "News",
+    "pageSubtitle": "All the latest from A.D. Cala Pozuelo.",
+    "empty": "No news published yet. Check back soon.",
+    "related": "Related news",
+    "back": "Back to news"
+  },
+  "players": {
+    "pageTitle": "Squad",
+    "pageSubtitle": "First team players, current season.",
+    "empty": "The squad hasn't been published yet.",
+    "numberShort": "No."
+  },
+  "matches": {
+    "pageTitle": "Fixtures",
+    "pageSubtitle": "Upcoming matches this season.",
+    "empty": "No matches scheduled at the moment.",
+    "vs": "vs.",
+    "home": "Home",
+    "away": "Away",
+    "postponed": "Postponed"
+  },
+  "results": {
+    "pageTitle": "Results",
+    "pageSubtitle": "Matches played and league standings.",
+    "emptyMatches": "No matches have been played yet.",
+    "standingsTitle": "Standings",
+    "emptyStandings": "Standings aren't available yet.",
+    "columns": {
+      "team": "Team",
+      "played": "P",
+      "won": "W",
+      "drawn": "D",
+      "lost": "L",
+      "goalsFor": "GF",
+      "goalsAgainst": "GA",
+      "points": "Pts"
+    }
+  },
+  "gallery": {
+    "pageTitle": "Gallery",
+    "pageSubtitle": "Photo albums from matches and events.",
+    "empty": "No albums published yet.",
+    "back": "Back to gallery",
+    "emptyAlbum": "This album has no photos yet."
+  },
+  "sponsors": {
+    "pageTitle": "Sponsors",
+    "pageSubtitle": "Thanks to those who make the club possible.",
+    "empty": "No sponsors published yet.",
+    "tiers": {
+      "oro": "Gold",
+      "plata": "Silver",
+      "bronce": "Bronze"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageSubtitle": "Get in touch or follow us on social media.",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "social": "Social media",
+    "defaultAddress": "Polideportivo El Pradillo, Camino de las Huertas s/n, Pozuelo de Alarcón (Madrid, Spain)"
+  }
+}
